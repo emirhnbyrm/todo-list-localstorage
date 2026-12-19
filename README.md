@@ -1,7 +1,7 @@
 Bugünkü Planım
 Günlük görevlerini ekleyebileceğin, tamamladıklarını işaretleyebileceğin ve listeden silebileceğin küçük bir web uygulaması.
+Çalıştırma
 
-   Çalıştırma
 1. Proje klasörünü VS Code’da aç.
 2. Live Server eklentisini yükle.
 3. index.html dosyasına sağ tıkla ve Open with Live Server seçeneğini seç.
