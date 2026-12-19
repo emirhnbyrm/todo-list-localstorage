@@ -1,19 +1,3 @@
-// const taskInput = document.getElementById("taskInput");
-// const addTaskBtn = document.getElementById("addTaskBtn");
-// const taskList = document.getElementById("taskList");
-
-// // input değer alma
-
-// var task = document.getElementById("taskInput").value; // Input değerini task değerinin içine aldık
-
-// if (task !== "") // eğer değer yani task"input" boş değil ise 
-//     {
-//         var li = document.createElement("li"); // li elementini oluşturduk 
-//         li.textContent = task; // li nin içine input değerini yazdırdık
-        
-// }
-// nfn
-
 const taskInput = document.getElementById("taskInput");
 const addButton = document.getElementById("addButton");
 const taskList = document.getElementById("taskList");
