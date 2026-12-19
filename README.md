@@ -1,7 +1,5 @@
 Bugünkü Planım
-Günlük görevlerini ekleyebileceğin, tamamladıklarını işaretleyebileceğin ve listeden silebileceğin küçük bir web uygulaması.
-
-Çalıştırma
+Günlük görevlerini ekleyebileceğin, tamamladıklarını işaretleyebileceğin ve listeden silebileceğin küçük bir web uygulaması. Çalıştırmak için.
 
 1. Proje klasörünü VS Code’da aç.
 2. Live Server eklentisini yükle.
