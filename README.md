@@ -1,5 +1,6 @@
 Bugünkü Planım
 Günlük görevlerini ekleyebileceğin, tamamladıklarını işaretleyebileceğin ve listeden silebileceğin küçük bir web uygulaması.
+
 Çalıştırma
 
 1. Proje klasörünü VS Code’da aç.
